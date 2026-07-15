@@ -1,0 +1,27 @@
+# VS Code local state
+.vscode/
+
+# Local secrets/config
+.vscode/sftp.json
+
+# macOS
+.DS_Store
+
+# SiteGround / hosting artifacts
+kindalostbutfine.com/logs/
+kindalostbutfine.com/webstats/
+kindalostbutfine.com/public_html/php_errorlog
+
+# WordPress generated content
+kindalostbutfine.com/public_html/wp-content/uploads/
+kindalostbutfine.com/public_html/wp-content/cache/
+kindalostbutfine.com/public_html/wp-content/upgrade/
+kindalostbutfine.com/public_html/wp-content/backups/
+kindalostbutfine.com/public_html/wp-content/ai1wm-backups/
+kindalostbutfine.com/public_html/wp-content/*.sql
+kindalostbutfine.com/public_html/wp-content/*.zip
+kindalostbutfine.com/public_html/wp-content/*.gz
+
+# Optional local environment files
+kindalostbutfine.com/public_html/wp-config-local.php
+kindalostbutfine.com/public_html/.env
